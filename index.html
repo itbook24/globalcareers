@@ -1,260 +1,499 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0a1628">
-  <title>Global Careers | International Internships & Graduate Opportunities</title>
-  <meta name="description" content="Discover international internships, fellowships, graduate programmes and remote opportunities. Check eligibility, deadlines and official application links.">
-  <meta name="robots" content="index,follow">
-  <link rel="canonical" href="https://itbook24.github.io/globalcareers/">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Global Careers | International Internship Directory">
-  <meta property="og:description" content="Explore internships, fellowships and graduate opportunities worldwide.">
-  <meta property="og:url" content="https://itbook24.github.io/globalcareers/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--navy:#0a1628;--navy2:#102544;--gold:#d4af37;--green:#10b981;--ink:#edf2fa;--muted:#aab7ca;--line:rgba(255,255,255,.13);--panel:rgba(255,255,255,.055);--danger:#fbbf24}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--navy);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.6}a{color:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
-    .skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#111;padding:10px;z-index:999}.skip:focus{left:8px}
-    .topline{height:3px;background:linear-gradient(90deg,var(--gold),var(--green))}
-    header{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#173761 0%,#0a1628 62%);border-bottom:1px solid rgba(212,175,55,.18)}
-    header:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 25%,rgba(212,175,55,.14),transparent 32%),radial-gradient(circle at 85% 35%,rgba(16,185,129,.12),transparent 34%);pointer-events:none}
-    nav{position:sticky;top:0;z-index:20;background:rgba(7,16,31,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    .navin{height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-    .logo{font:700 1.35rem "Playfair Display",serif;text-decoration:none;color:var(--gold);white-space:nowrap}.navlinks{display:flex;align-items:center;gap:22px}.navlinks a{text-decoration:none;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--gold)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 19px;border-radius:999px;text-decoration:none;border:1px solid transparent;font-weight:700;font-size:.9rem;cursor:pointer;transition:.2s}
-    .gold{background:linear-gradient(135deg,#f4df91,var(--gold));color:#1a1608}.outline{border-color:rgba(212,175,55,.6);color:#f4df91;background:rgba(255,255,255,.035)}.btn:hover{transform:translateY(-2px)}
-    .hero{position:relative;text-align:center;padding:88px 0 76px}.hero .inner{position:relative;max-width:850px;margin:auto}.eyebrow{display:inline-block;border:1px solid rgba(16,185,129,.45);background:rgba(16,185,129,.1);color:#c8ffeb;padding:7px 15px;border-radius:99px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
-    h1,h2,h3{font-family:"Playfair Display",Georgia,serif}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.08;margin:22px 0;background:linear-gradient(110deg,#fff8dc,var(--gold),#fff);background-clip:text;-webkit-background-clip:text;color:transparent}
-    .lead{max-width:680px;margin:0 auto;color:#c1ccdc;font-size:1.08rem}.heroactions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
-    .stats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}.stat{min-width:145px;padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.045)}.stat b{display:block;color:var(--gold);font:700 1.35rem "Playfair Display",serif}.stat span{color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
-    main{padding:46px 0 30px}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:20px}.sectionhead h2{font-size:clamp(1.7rem,4vw,2.35rem);color:var(--gold);margin:0}.sectionhead p{color:var(--muted);margin:4px 0 0}
-    .filters{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--panel);display:grid;grid-template-columns:2fr repeat(3,1fr);gap:12px;margin-bottom:20px}
-    label{display:block;color:#cbd5e3;font-size:.78rem;font-weight:700;margin:0 0 6px}input,select{width:100%;min-height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:#0d1e35;color:var(--ink);padding:10px 12px;font:inherit}input::placeholder{color:#8796ad}select:focus,input:focus{outline:2px solid rgba(212,175,55,.65);outline-offset:1px}
-    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 2px 22px;color:var(--muted);font-size:.88rem}.clear{background:none;border:0;color:var(--gold);text-decoration:underline;cursor:pointer;font:inherit}
-    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{display:flex;flex-direction:column;min-height:290px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(255,255,255,.025));overflow:hidden;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.55)}
-    .cardtop{padding:17px 18px 10px;display:flex;justify-content:space-between;gap:10px;align-items:center}.tag{display:inline-block;padding:4px 9px;border-radius:99px;background:rgba(16,185,129,.12);color:#8df0c9;border:1px solid rgba(16,185,129,.28);font-size:.72rem;font-weight:700}.type{color:var(--muted);font-size:.75rem}
-    .cardbody{padding:0 18px 18px;display:flex;flex-direction:column;flex:1}.card h3{font-size:1.2rem;line-height:1.3;margin:6px 0}.org{color:var(--gold);font-weight:700;font-size:.9rem}.details{color:var(--muted);font-size:.84rem;margin:8px 0}.desc{color:#d2dbea;font-size:.9rem;flex:1}.facts{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}.fact{font-size:.72rem;color:#cbd5e3;background:rgba(255,255,255,.06);border-radius:6px;padding:4px 7px}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}.deadline{font-size:.76rem;color:var(--muted)}.apply{padding:9px 14px;font-size:.8rem}
-    .empty{grid-column:1/-1;text-align:center;padding:48px 20px;border:1px dashed rgba(212,175,55,.4);border-radius:18px;background:rgba(212,175,55,.035)}.empty h3{font-size:1.45rem;color:var(--gold);margin:0 0 8px}.empty p{max-width:620px;color:var(--muted);margin:0 auto 15px}
-    .notice{margin:28px 0;padding:18px 20px;border:1px solid rgba(251,191,36,.55);border-left:5px solid var(--danger);border-radius:12px;background:rgba(245,158,11,.09);color:#f7e6c3}.notice strong{display:block;color:#ffd36e;margin-bottom:4px}
-    .trust{padding:44px 0}.trust h2,.share h2{text-align:center;color:var(--gold);font-size:2rem;margin:0 0 22px}.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.trustcard{padding:23px;border:1px solid rgba(16,185,129,.3);border-radius:15px;background:var(--panel);text-align:center}.trustcard .symbol{font-size:1.8rem}.trustcard h3{color:var(--gold);margin:8px 0}.trustcard p{font-size:.88rem;color:var(--muted);margin:0}
-    .share{text-align:center;padding:12px 0 48px}.sharelinks{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.sharelinks a{padding:10px 18px;border-radius:99px;text-decoration:none;font-weight:700;font-size:.86rem}.fb{background:#1877f2}.wa{background:#168b49}.tg{background:#229ed9}
-    footer{background:#060e1b;border-top:1px solid rgba(212,175,55,.2);padding:34px 0 28px;color:var(--muted);font-size:.82rem}footer .footgrid{display:grid;grid-template-columns:2fr 1fr;gap:24px}footer h3{color:var(--gold);margin:0 0 8px}footer a{color:#cbd5e3;text-decoration:none}footer a:hover{color:var(--gold)}.footlinks{display:flex;gap:12px;flex-wrap:wrap}.copyright{border-top:1px solid var(--line);margin-top:22px;padding-top:15px}
-    .smallprint{font-size:.76rem;color:#8796ad}.mobilemenu{display:none}
-    @media(max-width:850px){.filters{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{gap:12px}}
-    @media(max-width:600px){.wrap{width:min(100% - 28px,1160px)}.navin{height:60px}.navlinks a:not(.navcta){display:none}.hero{padding:68px 0 60px}.heroactions .btn{width:100%;max-width:290px}.stats{gap:8px}.stat{min-width:calc(33.33% - 8px);padding:9px 5px}.stat b{font-size:1.15rem}.stat span{font-size:.62rem}.filters{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.sectionhead{display:block}.sectionhead p{font-size:.9rem}.trustgrid{grid-template-columns:1fr}footer .footgrid{grid-template-columns:1fr}.toolbar{align-items:flex-start}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Careers | International Internships</title>
+<meta name="description" content="Find international internships, UN internships, research opportunities and global career programs.">
+<style>
+:root{
+  --bg:#07111f;--card:#112238;--gold:#f2c96d;
+  --text:#edf3fa;--muted:#aab9ca;--line:#293d55;
+  --green:#8be0ad;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:Arial,sans-serif;line-height:1.6
+}
+.container{width:min(1100px,92%);margin:auto}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:15px}
+.logo{font-size:22px;font-weight:bold;color:white;text-decoration:none}
+.logo span{color:var(--gold)}
+nav a{color:var(--muted);text-decoration:none;margin-left:15px}
+.hero{padding:55px 0 30px}
+.hero small{color:var(--gold);letter-spacing:2px;font-weight:bold}
+.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.15;margin:12px 0}
+.hero h1 span{color:var(--gold)}
+.hero p{color:var(--muted);max-width:700px}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.stat{background:var(--card);border:1px solid var(--line);padding:10px 15px;border-radius:10px}
+.stat b{color:var(--gold)}
+.filters{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin:25px 0}
+input,select{
+  padding:13px;background:var(--card);border:1px solid var(--line);
+  border-radius:9px;color:white;font-size:15px;width:100%
+}
+h2{font-size:25px;margin:30px 0 15px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:14px;padding:19px;display:flex;flex-direction:column
+}
+.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.status{color:var(--green);font-size:12px;border:1px solid #315d48;
+  border-radius:30px;padding:3px 9px}
+.deadline{color:var(--gold);font-size:13px}
+.card h3{font-size:19px;line-height:1.35;margin:13px 0 4px}
+.org{color:var(--muted);font-size:14px}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+.tag{background:#1b3049;border:1px solid var(--line);padding:4px 9px;
+  border-radius:20px;font-size:12px;color:#d5dfeb}
+.desc{color:var(--muted);font-size:14px;flex:1}
+.actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:12px}
+.apply{background:var(--gold);color:#17202b;padding:9px 14px;
+  border-radius:8px;text-decoration:none;font-weight:bold}
+.source{color:var(--muted);font-size:13px}
+.ad-slot{
+  grid-column:1/-1;min-height:110px;border:1px dashed #6b5b36;
+  background:#171f2b;border-radius:12px;padding:18px;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;color:#b8aa84
+}
+.ad-slot small{display:block;color:#8d99a7;margin-top:5px}
+.notice{margin:25px 0;background:#302817;border:1px solid #6b572c;
+  padding:16px;border-radius:10px;color:#ead8a9;font-size:14px}
+footer{border-top:1px solid var(--line);margin-top:45px;padding:28px 0;color:var(--muted)}
+footer a{color:var(--gold);margin-right:15px}
+.empty{display:none;color:var(--muted);padding:25px;text-align:center}
+@media(max-width:700px){
+  .grid{grid-template-columns:1fr}
+  .filters{grid-template-columns:1fr}
+  nav{align-items:flex-start;flex-direction:column}
+  nav a{margin:0 12px 0 0}
+}
+</style>
 </head>
 <body>
-  <a class="skip" href="#opportunities">Skip to opportunities</a>
-  <div class="topline"></div>
-  <nav aria-label="Main navigation">
-    <div class="wrap navin">
-      <a class="logo" href="#top">Global Careers</a>
-      <div class="navlinks">
-        <a href="#opportunities">Opportunities</a><a href="#about">About</a><a href="#editorial">How we verify</a>
-        <a class="btn gold navcta" href="#opportunities">Explore listings</a>
-      </div>
-    </div>
-  </nav>
 
-  <header id="top">
-    <div class="wrap hero">
-      <div class="inner">
-        <span class="eyebrow">International Internship Directory</span>
-        <h1>Your next global opportunity starts here.</h1>
-        <p class="lead">Discover internships, fellowships, graduate programmes and early-career opportunities from organizations around the world. Always apply through the official source.</p>
-        <div class="heroactions">
-          <a class="btn gold" href="#opportunities">Explore opportunities</a>
-          <a class="btn outline" href="#editorial">Our verification process</a>
-        </div>
-        <div class="stats" aria-label="Directory information">
-          <div class="stat"><b id="totalStat">0</b><span>Published listings</span></div>
-          <div class="stat"><b>Global</b><span>Opportunity search</span></div>
-          <div class="stat"><b>Official</b><span>Application sources</span></div>
-        </div>
-      </div>
-    </div>
-  </header>
+<header>
+<div class="container">
+<nav>
+<a class="logo" href="#">GLOBAL<span>CAREERS</span></a>
+<div>
+<a href="#internships">Internships</a>
+<a href="#about">About</a>
+<a href="mailto:YOUR_EMAIL@gmail.com">Contact</a>
+</div>
+</nav>
+</div>
+</header>
 
-  <main class="wrap" id="opportunities">
-    <div class="sectionhead">
-      <div><h2>Explore opportunities</h2><p>Search by keyword, location, opportunity type or funding.</p></div>
-      <span class="smallprint">Listings are reviewed before publication.</span>
-    </div>
+<main class="container">
 
-    <section class="filters" aria-label="Opportunity filters">
-      <div><label for="search">Search</label><input id="search" type="search" placeholder="Job title, organization or keyword" autocomplete="off"></div>
-      <div><label for="country">Country / region</label><select id="country"><option value="">All locations</option></select></div>
-      <div><label for="kind">Opportunity type</label><select id="kind"><option value="">All types</option><option>Internship</option><option>Fellowship</option><option>Graduate programme</option><option>Traineeship</option><option>Research</option><option>Volunteer</option><option>Job</option></select></div>
-      <div><label for="funding">Funding</label><select id="funding"><option value="">Any funding</option><option>Paid</option><option>Unpaid</option><option>Not specified</option></select></div>
-    </section>
+<section class="hero">
+<small>INTERNATIONAL INTERNSHIP DIRECTORY</small>
+<h1>Discover Your Next <span>Global Opportunity</span></h1>
+<p>
+Explore international internships, United Nations opportunities,
+climate research placements and global development programs.
+Always check the official vacancy page before applying.
+</p>
+<div class="stats">
+<div class="stat"><b>12</b> Opportunities</div>
+<div class="stat"><b>Official</b> Sources</div>
+<div class="stat"><b>2027</b> Opportunities</div>
+</div>
+</section>
 
-    <div class="toolbar">
-      <span id="resultCount" aria-live="polite">0 opportunities</span>
-      <button class="clear" id="clearFilters" type="button">Clear filters</button>
-    </div>
-    <div class="grid" id="jobGrid" aria-live="polite"></div>
+<section id="internships">
+<h2>Latest Internship Opportunities</h2>
 
-    <div class="notice" role="note">
-      <strong>Important: check eligibility before applying</strong>
-      Nationality, work authorization, education level, language and location requirements can apply. Deadlines and availability may change. Confirm every detail on the employer's official website. Global Careers never charges applicants to access a listing.
-    </div>
-  </main>
+<div class="filters">
+<input id="search" placeholder="Search internship, organization or country..." oninput="filterCards()">
+<select id="country" onchange="filterCards()">
+<option value="">All Countries</option>
+<option>Thailand</option>
+<option>China</option>
+<option>Germany</option>
+<option>Remote</option>
+<option>Taiwan</option>
+<option>Switzerland</option>
+</select>
+</div>
 
-  <section class="wrap trust" id="about">
-    <h2>Why use Global Careers?</h2>
-    <div class="trustgrid">
-      <article class="trustcard"><div class="symbol" aria-hidden="true">✓</div><h3>Source-led listings</h3><p>We prioritize original employer and institution pages, and link applicants directly to the source.</p></article>
-      <article class="trustcard"><div class="symbol" aria-hidden="true">🌍</div><h3>Worldwide discovery</h3><p>Find opportunities across countries, international organizations and remote-friendly programmes.</p></article>
-      <article class="trustcard"><div class="symbol" aria-hidden="true">⌕</div><h3>Clear information</h3><p>We aim to show funding, eligibility, location and deadlines only when the source provides them.</p></article>
-    </div>
-  </section>
+<div class="grid" id="grid">
 
-  <section class="wrap trust" id="editorial" style="padding-top:0">
-    <h2>How we verify opportunities</h2>
-    <div class="notice" style="margin-top:0">
-      Each listing should be checked against the original organization's page before it is published. We record the source URL, date last checked, application deadline, eligibility and funding details. AI may assist with research and formatting, but it does not replace human verification. Listings with unclear or expired details should be corrected, marked for review or removed.
-    </div>
-  </section>
+<!-- POST 1 -->
+<article class="card" data-country="Thailand">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">17 Dec 2026</span>
+</div>
+<h3>Intern – Administration (287486)</h3>
+<div class="org">United Nations ESCAP</div>
+<div class="tags">
+<span class="tag">Bangkok, Thailand</span>
+<span class="tag">Administration</span>
+<span class="tag">Unpaid</span>
+</div>
+<p class="desc">
+Support administrative and conference-related activities at the
+United Nations Economic and Social Commission for Asia and the Pacific.
+Applicants should check the official notice for education and other
+eligibility requirements. Internship expenses are not covered by ESCAP.
+</p>
+<div class="actions">
+<a class="apply" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-  <section class="wrap share">
-    <h2>Share Global Careers</h2>
-    <div class="sharelinks">
-      <a class="fb" id="shareFacebook" href="#" target="_blank" rel="noopener noreferrer">Facebook</a>
-      <a class="wa" id="shareWhatsApp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-      <a class="tg" id="shareTelegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
-    </div>
-  </section>
+<!-- POST 2 -->
+<article class="card" data-country="China">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">22 Dec 2026</span>
+</div>
+<h3>Intern – Administrative (289691)</h3>
+<div class="org">UN Resident Coordinator's Office in China</div>
+<div class="tags">
+<span class="tag">Beijing, China</span>
+<span class="tag">Administration</span>
+<span class="tag">Unpaid</span>
+</div>
+<p class="desc">
+Administrative internship supporting the work of the UN Resident
+Coordinator's Office in China. Review the official vacancy for
+the required academic background, tasks and application instructions.
+</p>
+<div class="actions">
+<a class="apply" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-  <footer>
-    <div class="wrap">
-      <div class="footgrid">
-        <div><h3>Global Careers</h3><p>Independent information directory for internships, fellowships, traineeships and early-career opportunities. We are not affiliated with the employers or organizations listed.</p><p>Always verify information on the official application page. Never pay a recruiter to obtain a job or internship.</p></div>
-        <div><h3>Information</h3><div class="footlinks"><a href="#about">About</a><a href="#editorial">Editorial policy</a><a href="mailto:contact@example.com">Contact</a><a href="privacy.html">Privacy policy</a></div><p class="smallprint">Replace the contact email and publish a real privacy policy before enabling analytics or advertising.</p></div>
-      </div>
-      <div class="copyright">© <span id="year"></span> Global Careers. Independent directory; details may change.</div>
-    </div>
-  </footer>
+<!-- POST 3 -->
+<article class="card" data-country="Thailand">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">02 Jan 2027</span>
+</div>
+<h3>Intern – Economic Affairs (289267)</h3>
+<div class="org">UN ESCAP – Macroeconomic Policy Division</div>
+<div class="tags">
+<span class="tag">Bangkok / Remote</span>
+<span class="tag">Economics</span>
+<span class="tag">3–6 months</span>
+</div>
+<p class="desc">
+Work on economic policy research and development-financing issues
+in the Asia-Pacific region. Applicants should be enrolled in or have
+completed the required university-level studies. The internship is
+unpaid and living costs are the intern's responsibility.
+</p>
+<div class="actions">
+<a class="apply" href="https://inspira.un.org/psc/UNCAREERS/EMPLOYEE/HRMS/c/UN_CUSTOMIZATIONS.UN_JOB_DETAIL.GBL?Action=A&JobOpeningId=289267&Page=UN_JOB_DETAIL" target="_blank" rel="noopener">Apply Now</a>
+<a class="source" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-  <script>
-    /*
-      PUBLISHING RULE:
-      Add a listing here only after checking its official source page.
-      Do not use affiliate/redirect links as the primary application URL.
-      Unknown information must be written as "Not specified", not guessed.
-    */
-    const opportunities = [
-      // Example data format (kept unpublished):
-      // {
-      //   title: "Internship title",
-      //   organization: "Official organization name",
-      //   location: "Country or Remote",
-      //   country: "Country",
-      //   type: "Internship",
-      //   funding: "Paid", // Paid | Unpaid | Not specified
-      //   deadline: "2027-03-15", // YYYY-MM-DD or "Not specified"
-      //   eligibility: "Eligibility summary from the official source",
-      //   description: "Original concise summary checked by an editor.",
-      //   officialUrl: "https://official-organization.example/apply",
-      //   sourceUrl: "https://official-organization.example/programme",
-      //   lastVerified: "2026-12-11"
-      // }
-    ];
+<!-- POST 4 -->
+<article class="card" data-country="Thailand">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">21 Jan 2027</span>
+</div>
+<h3>Intern – Population and Social Development (290001)</h3>
+<div class="org">UN ESCAP – Social Development Division</div>
+<div class="tags">
+<span class="tag">Bangkok, Thailand</span>
+<span class="tag">Social Development</span>
+<span class="tag">Unpaid</span>
+</div>
+<p class="desc">
+Contribute to research and activities related to population and
+social development in the Asia-Pacific region. Check the official
+vacancy for the detailed academic requirements and application steps.
+</p>
+<div class="actions">
+<a class="apply" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://www.unescap.org/jobs/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-    const $ = (id) => document.getElementById(id);
-    const safeUrl = (value) => {
-      try {
-        const u = new URL(value);
-        return (u.protocol === "https:" || u.protocol === "http:") ? u.href : "";
-      } catch { return ""; }
-    };
-    const escapeHTML = (value) => String(value ?? "").replace(/[&<>"']/g, ch => ({
-      "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-    }[ch]));
+<!-- POST 5 -->
+<article class="card" data-country="Remote">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">07 Jan 2027</span>
+</div>
+<h3>Intern – Transparency Division, Systems and Tools Unit</h3>
+<div class="org">UNFCCC</div>
+<div class="tags">
+<span class="tag">Remote</span>
+<span class="tag">Data Science / AI</span>
+<span class="tag">3–6 months</span>
+</div>
+<p class="desc">
+Support data services, reporting tools and data-quality work related
+to climate action. Suitable academic backgrounds include computer
+science, engineering, data science and artificial intelligence.
+English fluency and a reliable computer/internet connection are required.
+</p>
+<div class="actions">
+<a class="apply" href="https://unfccc.int/secretariat/employment/recruitment" target="_blank" rel="noopener">Apply Now</a>
+<a class="source" href="https://unfccc.int/about-us/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-    function populateCountries() {
-      const countries = [...new Set(opportunities.map(o => o.country).filter(Boolean))].sort();
-      $("country").innerHTML = '<option value="">All locations</option>' +
-        countries.map(c => `<option value="${escapeHTML(c)}">${escapeHTML(c)}</option>`).join("");
-    }
+<!-- AD SLOT 1: PASTE YOUR AD CODE BELOW -->
+<div class="ad-slot">
+<div>
+<strong>ADVERTISEMENT</strong>
+<small>AD SLOT 1 — Paste your ad network code here</small>
+<!-- PASTE AD CODE HERE -->
+</div>
+</div>
 
-    function render() {
-      const q = $("search").value.trim().toLowerCase();
-      const country = $("country").value;
-      const kind = $("kind").value;
-      const funding = $("funding").value;
-      const filtered = opportunities.filter(o => {
-        const haystack = [o.title,o.organization,o.location,o.country,o.description,o.eligibility].join(" ").toLowerCase();
-        return (!q || haystack.includes(q)) &&
-          (!country || o.country === country) &&
-          (!kind || o.type === kind) &&
-          (!funding || o.funding === funding);
-      });
+<!-- POST 6 -->
+<article class="card" data-country="Remote">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">10 Jan 2027</span>
+</div>
+<h3>Intern – Stakeholder Engagement Team</h3>
+<div class="org">UNFCCC – Communications & Engagement Division</div>
+<div class="tags">
+<span class="tag">Remote</span>
+<span class="tag">Climate / Communications</span>
+<span class="tag">3–6 months</span>
+</div>
+<p class="desc">
+Assist with stakeholder engagement, research, communication activities
+and preparation of analytical materials related to climate action.
+Applicants must meet UNFCCC academic eligibility requirements and
+have strong English skills.
+</p>
+<div class="actions">
+<a class="apply" href="https://unfccc.int/secretariat/employment/recruitment" target="_blank" rel="noopener">Apply Now</a>
+<a class="source" href="https://unfccc.int/about-us/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-      $("totalStat").textContent = opportunities.length;
-      $("resultCount").textContent = `${filtered.length} ${filtered.length === 1 ? "opportunity" : "opportunities"} found`;
-      const grid = $("jobGrid");
+<!-- POST 7 -->
+<article class="card" data-country="Germany">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">18 Dec 2026</span>
+</div>
+<h3>Intern – Adaptation Division, Response Subdivision</h3>
+<div class="org">UNFCCC</div>
+<div class="tags">
+<span class="tag">Bonn / Remote terms to verify</span>
+<span class="tag">Climate Adaptation</span>
+</div>
+<p class="desc">
+Support the work of the Adaptation Division and its Response
+Subdivision. This opportunity relates to climate adaptation and
+loss-and-damage work. Review the official announcement for the
+specific work arrangement and eligibility.
+</p>
+<div class="actions">
+<a class="apply" href="https://unfccc.int/secretariat/employment/recruitment" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://unfccc.int/about-us/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-      if (!filtered.length) {
-        grid.innerHTML = `<div class="empty">
-          <h3>${opportunities.length ? "No matching opportunities" : "New opportunities are being reviewed"}</h3>
-          <p>${opportunities.length ? "Try changing your search or clearing the filters." : "We are preparing source-checked listings. We have intentionally not carried over unverified or potentially expired entries from the previous page. Please check back soon."}</p>
-          <button class="btn outline" type="button" id="emptyClear">Clear filters</button>
-        </div>`;
-        const emptyClear = $("emptyClear");
-        if (emptyClear) emptyClear.addEventListener("click", clearFilters);
-        return;
-      }
+<!-- POST 8 -->
+<article class="card" data-country="Germany">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">20 Dec 2026</span>
+</div>
+<h3>Intern – Mitigation Division, Data Service Unit</h3>
+<div class="org">UNFCCC</div>
+<div class="tags">
+<span class="tag">Climate Data</span>
+<span class="tag">Research</span>
+</div>
+<p class="desc">
+Assist with data-service activities supporting climate mitigation
+work. Candidates interested in climate data, research and information
+systems should consult the official vacancy announcement for details.
+</p>
+<div class="actions">
+<a class="apply" href="https://unfccc.int/secretariat/employment/recruitment" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://unfccc.int/about-us/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-      grid.innerHTML = filtered.map(o => {
-        const applyUrl = safeUrl(o.officialUrl);
-        const sourceUrl = safeUrl(o.sourceUrl);
-        const deadline = o.deadline && o.deadline !== "Not specified"
-          ? `Deadline: ${escapeHTML(o.deadline)}` : "Deadline: Not specified";
-        return `<article class="card">
-          <div class="cardtop"><span class="tag">${escapeHTML(o.type || "Opportunity")}</span><span class="type">${escapeHTML(o.funding || "Not specified")}</span></div>
-          <div class="cardbody">
-            <h3>${escapeHTML(o.title)}</h3>
-            <div class="org">${escapeHTML(o.organization)}</div>
-            <div class="details">⌖ ${escapeHTML(o.location || "Location not specified")}</div>
-            <p class="desc">${escapeHTML(o.description || "See the official source for programme details.")}</p>
-            <div class="facts"><span class="fact">${escapeHTML(o.country || "Location varies")}</span><span class="fact">${escapeHTML(o.eligibility || "Check eligibility")}</span></div>
-            <div class="cardfoot"><span class="deadline">${deadline}</span>
-              ${applyUrl ? `<a class="btn gold apply" href="${escapeHTML(applyUrl)}" target="_blank" rel="noopener noreferrer">Official apply ↗</a>` : `<span class="smallprint">Application link unavailable</span>`}
-            </div>
-            <p class="smallprint">Last checked: ${escapeHTML(o.lastVerified || "Not recorded")}${sourceUrl ? ` · <a href="${escapeHTML(sourceUrl)}" target="_blank" rel="noopener noreferrer">Source</a>` : ""}</p>
-          </div>
-        </article>`;
-      }).join("");
-    }
+<!-- POST 9 -->
+<article class="card" data-country="Germany">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">20 Dec 2026</span>
+</div>
+<h3>Intern – Mitigation Division, Data Service Unit</h3>
+<div class="org">UNFCCC – Second Internship Opening</div>
+<div class="tags">
+<span class="tag">Climate Data</span>
+<span class="tag">Research Support</span>
+</div>
+<p class="desc">
+A second internship opening in the Mitigation Division's Data Service
+Unit. Review the official announcement carefully to identify the
+specific duties and required academic background for this opening.
+</p>
+<div class="actions">
+<a class="apply" href="https://unfccc.int/secretariat/employment/recruitment" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://unfccc.int/about-us/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-    function clearFilters() {
-      $("search").value = "";
-      $("country").value = "";
-      $("kind").value = "";
-      $("funding").value = "";
-      render();
-    }
+<!-- POST 10 -->
+<article class="card" data-country="Taiwan">
+<div class="top">
+<span class="status">Upcoming application window</span>
+<span class="deadline">15 Jan 2027</span>
+</div>
+<h3>Taiwan International Internship Program (TIIP)</h3>
+<div class="org">Academia Sinica</div>
+<div class="tags">
+<span class="tag">Taiwan</span>
+<span class="tag">Research</span>
+<span class="tag">Undergraduate / Master's</span>
+</div>
+<p class="desc">
+International research internship for third-year and final-year
+undergraduate students, master's students and eligible B.S./M.S.
+degree holders. PhD students and previous TIIP participants are
+not eligible. Applications open from 15 December 2026.
+</p>
+<div class="actions">
+<a class="apply" href="https://tigpsip.apps.sinica.edu.tw/index.php" target="_blank" rel="noopener">Application Portal</a>
+<a class="source" href="https://tiip.dia.sinica.edu.tw/pages/4048" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-    ["search","country","kind","funding"].forEach(id => {
-      $(id).addEventListener(id === "search" ? "input" : "change", render);
-    });
-    $("clearFilters").addEventListener("click", clearFilters);
+<!-- AD SLOT 2: PASTE YOUR AD CODE BELOW -->
+<div class="ad-slot">
+<div>
+<strong>ADVERTISEMENT</strong>
+<small>AD SLOT 2 — Paste your ad network code here</small>
+<!-- PASTE AD CODE HERE -->
+</div>
+</div>
 
-    const pageUrl = encodeURIComponent(window.location.href);
-    const shareText = encodeURIComponent("Explore international internships and global career opportunities with Global Careers.");
-    $("shareFacebook").href = `https://www.facebook.com/sharer/sharer.php?u=${pageUrl}`;
-    $("shareWhatsApp").href = `https://wa.me/?text=${shareText}%20${pageUrl}`;
-    $("shareTelegram").href = `https://t.me/share/url?url=${pageUrl}&text=${shareText}`;
-    $("year").textContent = new Date().getFullYear();
+<!-- POST 11 -->
+<article class="card" data-country="Thailand">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">30 Jan 2027</span>
+</div>
+<h3>JICA Thailand Internship 2027</h3>
+<div class="org">Japan International Cooperation Agency</div>
+<div class="tags">
+<span class="tag">Bangkok, Thailand</span>
+<span class="tag">Full-time</span>
+<span class="tag">Unpaid</span>
+</div>
+<p class="desc">
+A full-time internship at the JICA Thailand Office. Applicants should
+prepare a CV, academic transcript and English-proficiency evidence.
+The internship is unpaid and participants must cover travel,
+accommodation, living and other participation costs.
+</p>
+<div class="actions">
+<a class="apply" href="https://www.jica.go.jp/english/overseas/thailand/information/topics/2026/" target="_blank" rel="noopener">Application Details</a>
+<a class="source" href="https://www.jica.go.jp/english/overseas/thailand/information/topics/2026/" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
 
-    populateCountries();
-    render();
-  </script>
+<!-- POST 12 -->
+<article class="card" data-country="Remote">
+<div class="top">
+<span class="status">Open</span>
+<span class="deadline">20 Dec 2026</span>
+</div>
+<h3>Intern – Adaptation Division, Response Subdivision</h3>
+<div class="org">UNFCCC – WIM ExCom Workstream</div>
+<div class="tags">
+<span class="tag">Climate Policy</span>
+<span class="tag">Research</span>
+</div>
+<p class="desc">
+Support work related to the Warsaw International Mechanism Executive
+Committee workstream. The role is connected to adaptation and
+loss-and-damage policy. Check the official vacancy page for the
+detailed work modality, study requirements and application steps.
+</p>
+<div class="actions">
+<a class="apply" href="https://unfccc.int/secretariat/employment/recruitment" target="_blank" rel="noopener">Apply / Details</a>
+<a class="source" href="https://unfccc.int/about-us/internships" target="_blank" rel="noopener">Official source ↗</a>
+</div>
+</article>
+
+</div>
+
+<div class="empty" id="empty">No matching opportunities found.</div>
+
+<div class="notice">
+<strong>Important applicant notice:</strong>
+Deadlines and vacancies can change. Always confirm the current
+status, eligibility, visa requirements, funding and application
+instructions on the official organization website before applying.
+UN internships are often unpaid. Never pay anyone for an internship
+application or recruitment.
+</div>
+</section>
+
+<section id="about">
+<h2>About Global Careers</h2>
+<p style="color:var(--muted)">
+Global Careers is an independent internship directory.
+We are not affiliated with the United Nations, JICA, Academia Sinica
+or any organization listed. We link to official vacancy sources
+where possible. Last reviewed: 11 December 2026.
+</p>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+<strong>GLOBALCAREERS</strong>
+<p>International Internship Directory</p>
+<a href="mailto:YOUR_EMAIL@gmail.com">Contact</a>
+<a href="#about">About</a>
+<a href="privacy.html">Privacy Policy</a>
+<p>© 2026 Global Careers. All rights reserved.</p>
+</div>
+</footer>
+
+<script>
+function filterCards(){
+  const query=document.getElementById('search').value.toLowerCase();
+  const country=document.getElementById('country').value;
+  const cards=document.querySelectorAll('.card');
+  let visible=0;
+
+  cards.forEach(card=>{
+    const text=card.innerText.toLowerCase();
+    const matchText=text.includes(query);
+    const matchCountry=!country || card.dataset.country===country;
+    const show=matchText && matchCountry;
+
+    card.style.display=show?'flex':'none';
+    if(show) visible++;
+  });
+
+  document.getElementById('empty').style.display=
+    visible===0?'block':'none';
+}
+</script>
+
 </body>
 </html>
