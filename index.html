@@ -166,21 +166,30 @@ input::placeholder { color:#aab9ca; }
 /* ADVERTISEMENT SLOTS */
 .ad-slot {
   grid-column:1/-1;
-  min-height:110px;
-  border:1px dashed #6b5b36;
-  background:#171f2b;
-  border-radius:12px;
-  padding:18px;
+  width:100%;
+  min-height:280px;
+  padding:15px;
   display:flex;
   align-items:center;
   justify-content:center;
-  text-align:center;
-  color:#b8aa84;
+  overflow:hidden;
 }
-.ad-slot small {
-  display:block;
-  color:#8d99a7;
-  margin-top:5px;
+.ad-banner {
+  width:300px;
+  max-width:100%;
+  min-height:250px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+.ad-native {
+  width:100%;
+  min-height:110px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
 }
 
 .notice {
@@ -346,12 +355,20 @@ footer a {
         </div>
       </article>
 
-      <!-- AD SLOT 1: AFTER POST 3 -->
+      <!-- BANNER AD 1: AFTER POST 3 -->
       <div class="ad-slot">
-        <div>
-          <strong>ADVERTISEMENT</strong>
-          <small>AD SLOT 1 — Paste your ad network code below</small>
-          <!-- PASTE AD NETWORK CODE HERE -->
+        <div class="ad-banner">
+          <script>
+            atOptions = {
+              'key': '7a7e21d83f4f4bd6ddfcf8e3e98edebb',
+              'format': 'iframe',
+              'height': 250,
+              'width': 300,
+              'params': {}
+            };
+          </script>
+          <script data-cfasync="false"
+            src="https://bellnewyork.org/22/7a7e21d83f4f4bd6ddfcf8e3e98edebb"></script>
         </div>
       </div>
 
@@ -429,12 +446,29 @@ footer a {
         </div>
       </article>
 
-      <!-- AD SLOT 2: AFTER POST 6 -->
+      <!-- BANNER AD 2: AFTER POST 6 -->
       <div class="ad-slot">
-        <div>
-          <strong>ADVERTISEMENT</strong>
-          <small>AD SLOT 2 — Paste your ad network code below</small>
-          <!-- PASTE AD NETWORK CODE HERE -->
+        <div class="ad-banner">
+          <script>
+            atOptions = {
+              'key': '7a7e21d83f4f4bd6ddfcf8e3e98edebb',
+              'format': 'iframe',
+              'height': 250,
+              'width': 300,
+              'params': {}
+            };
+          </script>
+          <script data-cfasync="false"
+            src="https://bellnewyork.org/22/7a7e21d83f4f4bd6ddfcf8e3e98edebb"></script>
+        </div>
+      </div>
+
+      <!-- NATIVE BANNER: AFTER POST 6 -->
+      <div class="ad-slot">
+        <div class="ad-native">
+          <script async fetchpriority="high" data-cfasync="false"
+            src="https://bellnewyork.org/21/25f72acf55c000b0abc98d5894ed5ed9"></script>
+          <div id="container-25f72acf55c000b0abc98d5894ed5ed9"></div>
         </div>
       </div>
 
@@ -508,12 +542,20 @@ footer a {
         </div>
       </article>
 
-      <!-- AD SLOT 3: AFTER POST 9 -->
+      <!-- BANNER AD 3: AFTER POST 9 -->
       <div class="ad-slot">
-        <div>
-          <strong>ADVERTISEMENT</strong>
-          <small>AD SLOT 3 — Paste your ad network code below</small>
-          <!-- PASTE AD NETWORK CODE HERE -->
+        <div class="ad-banner">
+          <script>
+            atOptions = {
+              'key': '7a7e21d83f4f4bd6ddfcf8e3e98edebb',
+              'format': 'iframe',
+              'height': 250,
+              'width': 300,
+              'params': {}
+            };
+          </script>
+          <script data-cfasync="false"
+            src="https://bellnewyork.org/22/7a7e21d83f4f4bd6ddfcf8e3e98edebb"></script>
         </div>
       </div>
 
@@ -591,12 +633,20 @@ footer a {
         </div>
       </article>
 
-      <!-- AD SLOT 4: AFTER POST 12 -->
+      <!-- BANNER AD 4: AFTER POST 12 -->
       <div class="ad-slot">
-        <div>
-          <strong>ADVERTISEMENT</strong>
-          <small>AD SLOT 4 — Paste your ad network code below</small>
-          <!-- PASTE AD NETWORK CODE HERE -->
+        <div class="ad-banner">
+          <script>
+            atOptions = {
+              'key': '7a7e21d83f4f4bd6ddfcf8e3e98edebb',
+              'format': 'iframe',
+              'height': 250,
+              'width': 300,
+              'params': {}
+            };
+          </script>
+          <script data-cfasync="false"
+            src="https://bellnewyork.org/22/7a7e21d83f4f4bd6ddfcf8e3e98edebb"></script>
         </div>
       </div>
 
@@ -660,6 +710,10 @@ function filterCards() {
     visible === 0 ? 'block' : 'none';
 }
 </script>
+
+<!-- SOCIAL BAR AD: LOAD ONCE PER PAGE -->
+<script data-cfasync="false"
+  src="https://bellnewyork.org/14/cba524c4755bae63c76d6d658a0680bf"></script>
 
 </body>
 </html>
